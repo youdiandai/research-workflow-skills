@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Figure Workflow"
+  short_description: "Reusable scientific research workflow"
+  default_prompt: "Use $research-figure-workflow for this research task."
+policy:
+  allow_implicit_invocation: true

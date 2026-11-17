@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Literature Review"
+  short_description: "Reusable scientific research workflow"
+  default_prompt: "Use $research-literature-review for this research task."
+policy:
+  allow_implicit_invocation: true

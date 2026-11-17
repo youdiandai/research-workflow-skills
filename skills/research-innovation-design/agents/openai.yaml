@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Innovation Design"
+  short_description: "Reusable scientific research workflow"
+  default_prompt: "Use $research-innovation-design for this research task."
+policy:
+  allow_implicit_invocation: true

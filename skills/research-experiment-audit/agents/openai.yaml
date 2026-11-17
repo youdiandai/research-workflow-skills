@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Experiment Audit"
+  short_description: "Reusable scientific research workflow"
+  default_prompt: "Use $research-experiment-audit for this research task."
+policy:
+  allow_implicit_invocation: true
