@@ -18,6 +18,12 @@ Group comparisons as external faithful reproduction, explicitly adapted external
 
 Check splits at the actual leakage unit: scene, route, sequence, frame, identity or shared capture. Different object IDs from the same image do not establish independence. Fit on training data, select on development data, and record test exposure. A revised protocol is allowed when scientifically justified, but preserve old results and declare new selection/exposure; never quietly reclaim independence or let a frozen protocol become an excuse to avoid a useful test.
 
+## Qualify the comparison before scaling
+
+Start from the contribution hypothesis and planned external comparator. Before full proposed-method runs, reproduce a small reference case with the official implementation where available, document versions and observed outputs, then prove a common data/output/metric path on real inputs. Run the cheapest mechanism or signal-validity test before scaling. Lock split units, train/inference information, budget, failure accounting, claims and decision criteria. Keep original, adapted, internal-control and ablation results distinct; an adapted or internal control cannot substitute silently for the closest external test.
+
+When the original baseline is unavailable, try a bounded faithful reproduction or choose an independently defensible comparator and record why. If no credible comparison exists or the key signal fails, return to contribution design instead of expanding a mismatched protocol. Deliver a claim-to-result map and an independently checked coverage and metrics ledger to `evidence-led-manuscript`.
+
 ## Fix remediable comparison gaps
 When data coverage, training organization, inputs or evaluation conditions prevent the intended fair comparison, first assess a bounded repair: reuse compatible artifacts, refit under matched conditions, evaluate missing categories or collect genuinely necessary data. Within existing authorization and resource limits, prioritize a feasible decisive repair over merely narrowing wording or rearranging tables. Document scope, cost, stopping criteria and selection safeguards before executing; preserve earlier results and test-exposure records.
 
