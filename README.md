@@ -14,6 +14,17 @@ Five complementary skills for literature research, contribution design, experime
 
 Use the skill relevant to the current question. The five skills cooperate through concise evidence handoffs; they do not require five compulsory stages for every task. They support strong positive scientific presentation without inventing evidence or hiding consequential negative findings.
 
+## Publication-first handoffs
+
+| Stage | Decision it owns | Handoff |
+| --- | --- | --- |
+| Literature review | What is already done, and what is fairly comparable? | Closest-prior mechanism matrix and external baseline readiness. |
+| Innovation design | What would be a publishable contribution, what would refute it, and is it feasible? | Minimum and stretch claims, applicable venue targets, cheap falsification test and stop rule. |
+| Experiment audit | Does the external baseline run, is the protocol fair, and do the results support the claim? | Runnable baseline check, matched evaluation and independently checked claim-to-result map. |
+| Manuscript | What can the evidence support, and how should it be explained? | Contribution-led paper, with unverified claims sent back to design or experiments. |
+
+Use the figure workflow when visual evidence or an editable method diagram is needed; it is not a separate approval gate. Narrow revisions can consume existing handoffs rather than restarting the workflow.
+
 ## Installation
 
 Clone or download this private repository using an authorized account. Copy the five folders inside `skills/` into the skills directory supported by your assistant, retaining each folder name and its `references/` and `agents/` files. For Codex installations using the standard personal directory, this is `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. Back up existing folders before replacing an installed version. Reload the assistant's skill inventory as required by your client.
