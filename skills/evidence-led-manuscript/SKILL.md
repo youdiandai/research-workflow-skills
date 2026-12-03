@@ -35,6 +35,10 @@ Use an available experiment-audit, research-figure, literature, document or othe
 3. Specify each paragraph's claim, evidence, explanation and transition. Plan every table and figure's message, placement and unique role. Remove redundant displays rather than showing every run.
 4. Draft and polish section by section; verify each paragraph before integrating it. Obtain intermediate approval only when requested or when a consequential ambiguity remains. If the user wants a complete draft for final review, continue without repeated permission prompts.
 
+## Accept evidence, not a retrospective contribution
+
+Use the contribution hypothesis and verified experiment handoff to build the paper's claim-to-evidence map. Write the strongest demonstrated contribution, explain what each comparison establishes, and distinguish mechanism evidence from overall performance and engineering diagnostics. If the central claim fails or a decisive fair comparison is missing, return that issue to design or experiment audit; rewrite only after the scientific claim has changed or its evidence is repaired. Do not use narrative polish, split tables or supplements to create novelty after the fact. Keep operational detail out of results unless it changes interpretation.
+
 ## Repair evidence gaps before presentation
 Audit whether the planned comparisons actually answer the research questions under compatible data, training, input-information and evaluation conditions. When a comparison is unfair or data coverage is insufficient, prioritize feasible, bounded supplementary experiments or data collection within authorization and resource limits. Reuse valid evidence and fill the decisive gap rather than rerunning everything or expanding without a stopping criterion.
 
