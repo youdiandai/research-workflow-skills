@@ -21,6 +21,10 @@ Build a reliable account of what is known and where useful research could go. Ke
 7. Check code availability, licensing, weights, data, compute and implementation gaps before recommending a method as runnable. Treat an official code link as availability evidence, not proof of a successful reproduction.
 8. Follow backward and forward citations for the closest work. Recheck recent literature before making novelty or state-of-the-art claims; state the search date and scope instead of claiming exhaustive global coverage.
 
+## Hand off evidence before method design
+
+For a new publication-oriented project, deliver a concise nearest-prior matrix before recommending a build. Compare the actual task, mechanism, data, train/inference inputs, supervision, output reference and evaluation conditions. Identify whether the proposed mechanism has already been demonstrated, which distinction remains unverified, and the search scope. Distinguish paper-only leads, retrieved code, verified official runs and matched evaluations; report missing assets rather than assuming a public repository works. Hand the closest overlap and at least one feasible external comparator with a candidate shared protocol to `research-innovation-design`. Experimental qualification belongs to `research-experiment-audit`; this stage does not claim reproducibility from availability alone.
+
 ## Scale with parallel work
 
 9. When breadth warrants agents, divide by complementary questions or method families. Give each worker the same inclusion criteria, ledger fields, citation rules and output language. Reserve complex synthesis and disputed evidence for suitably capable available agents; follow the user's model/cost preferences. Do not hardcode unavailable model names.
