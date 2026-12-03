@@ -24,6 +24,10 @@ Start from the contribution hypothesis and planned external comparator. Before f
 
 When the original baseline is unavailable, try a bounded faithful reproduction or choose an independently defensible comparator and record why. If no credible comparison exists or the key signal fails, return to contribution design instead of expanding a mismatched protocol. Deliver a claim-to-result map and an independently checked coverage and metrics ledger to `evidence-led-manuscript`.
 
+## Give pilots a decision and a budget
+
+Use one bounded pilot to check execution and invalidating assumptions. Declare its exit, the first decision-quality run, and any matched escalation before execution. A tiny overfit, a few correlated frames, or an optimization smoke test does not establish generalization or justify rejecting a learned method. Once the hard checks pass, move directly to a representative matched run with enough independent groups and coverage for the claim; choose the scale from task, pilot throughput and an established baseline, not a universal sample count. If both arms are undertrained, increase their budgets together under a predeclared rule. If the bounded check finds a real defect, repair that defect; do not repeat arbitrary miniature variants as a substitute for the decisive experiment.
+
 ## Fix remediable comparison gaps
 When data coverage, training organization, inputs or evaluation conditions prevent the intended fair comparison, first assess a bounded repair: reuse compatible artifacts, refit under matched conditions, evaluate missing categories or collect genuinely necessary data. Within existing authorization and resource limits, prioritize a feasible decisive repair over merely narrowing wording or rearranging tables. Document scope, cost, stopping criteria and selection safeguards before executing; preserve earlier results and test-exposure records.
 
