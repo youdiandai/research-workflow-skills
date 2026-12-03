@@ -20,6 +20,12 @@ Find a meaningful scientific problem and a feasible way to advance it. Keep docu
 6. Assess novelty, practical significance, technical soundness and evidence separately. Do not use journal quartiles or venue prestige as mechanical novelty thresholds. Consider the target venue's scope and likely expectations without guaranteeing acceptance.
 7. Begin with the strongest supportable contribution and a path to substantiate it. Keep the user's intended methodological contribution central when viable; do not automatically replace it with an applicability-boundary study because one category loses. Use targeted diagnosis to strengthen the method first, and propose a different paper focus only when evidence and the user's goals warrant it. Do not turn assessment into a catalogue of defensive qualifications. Preserve contradictory findings and material assumptions, but place them where they clarify interpretation.
 
+## Set the publication contribution before implementation
+
+Use the nearest-prior matrix and comparator inventory to write one contribution hypothesis in the form: under specified conditions, a specific change addresses a documented gap relative to the closest work and produces a measurable benefit. Write the minimum independently useful contribution, the stronger stretch contribution, the intended and fallback venue tiers when relevant, and the result or prior-art overlap that would make each claim untenable. Venue tiers are planning targets, not novelty scores or promises of acceptance.
+
+Before a substantial build, identify a truly comparable external method, a feasible common evaluation protocol and the cheapest falsification test, including resources and required inputs. Exploratory inspection and small pilots are allowed before the decision. If the delta is only a name, a direction reversal, a routine transplant, or an advantage supplied by extra information, redesign or stop unless a scientific or practical distinction can be tested. Hand the selected hypothesis, comparison, decision rules and fallback to `research-experiment-audit`; do not ask the manuscript stage to manufacture a contribution from finished runs.
+
 ## Design a small set of valuable candidates
 
 8. Use [references/contribution-cards.md](references/contribution-cards.md) to compare a few genuinely different routes. For each, connect problem → change → mechanism → expected value → discriminating evidence. Include a simpler alternative and the closest established method.
