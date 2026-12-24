@@ -1,99 +1,70 @@
 ---
 name: evidence-led-manuscript
-description: Plan, draft and revise research papers from claims and verified evidence, with section-to-paragraph outlines, figure/table plans and whole-paper consistency checks. Use for academic manuscript writing, restructuring, abstracts, scientific polishing or conversion of engineering-style reports into contribution-led papers.
+description: Plan, draft, restructure, polish or audit research papers against verified evidence. Use for abstracts, local revisions, turning technical reports into papers, whole-manuscript review and integration of approved text, figures and tables.
 ---
 
 # Write Evidence-Led Research Papers
 
-## Recover the paper's argument
-Write in the language requested for the manuscript, including Chinese; English skill metadata does not require an English manuscript.
+## Editing Contract
 
-Read the current manuscript, relevant older versions, actual method and verified results. Identify the scientific task, gap, central mechanism, supported contribution and intended venue. Separate what the method requires from how the experiment obtained those inputs. Do not present a new choice as standard practice without evidence, or treat dataset categories as the task's definition.
+Identify the latest author-approved source, requested operation, language, venue and protected material. Follow the latest instructions even if an earlier round allowed broader changes. Write in the requested language, including Chinese. Preserve the original and existing tracked changes. Use a new version for authorized edits and track changes when requested.
 
-Use [paper-planning.md](references/paper-planning.md) to build the outline and consistency ledger. Use the applicable document/PDF/LaTeX tools for authoring and rendering. Read user-requested writing skills without claiming unavailable capabilities.
+Choose scope separately from editing permission.
 
-For a local abstract, paragraph or caption request, inspect the affected evidence and consistency scope; do not force a full-manuscript rewrite. Use the whole-paper process for full drafting or changes with broad dependencies.
+- **Lite mode** covers a local correction, paragraph, abstract or caption. Inspect the relevant evidence, neighbors and linked claims, symbols or displays. Check only affected dependencies. Skip whole-paper ledgers and unrelated rewrites. Flag wider conflicts separately.
+- **Full mode** covers a complete draft, structural reorganization, changes with broad dependencies or final release. Trace claims and versions across the paper and verify the integrated deliverable. Full scope never grants editing rights.
 
-## Establish the editing contract before touching the draft
-Identify the authoritative author-approved version, the operation requested, and protected artifacts. Choose one mode:
-- **Scientific restructuring:** revise the question, claim hierarchy and experiment ordering only if asked; retain the original evidence and explicitly reconcile affected sections.
-- **Language polishing:** work section by section, paragraph by paragraph, and sentence by sentence in context. Preserve scientific meaning, symbols, numerical values and scope. Use tracked changes in Word when requested; do not silently accept/reject revisions or replace the source.
-- **Audit and integration:** when the author has approved the prose or asks only for verification, layout, figure integration or packaging, preserve their wording. Apply only authorized minimal corrections (e.g. verified transcription/rounding, cross-reference or symbol errors); list exact before/after, location and evidence. No discretionary rewriting, new experiments, new sampling, or replacement of approved figures. If a substantive scientific contradiction appears, report it separately before altering the frozen text.
+### Audit & Freeze Integration Mode
 
-These modes are not interchangeable. A request to evaluate directions, assess submission readiness or complete missing experiments is not permission to rewrite a manuscript. Respect the most recent version and scope even if a previous turn authorized broader drafting.
+For verification, submission assessment, approved material, layout, integration or packaging, follow [audit-and-integration.md](references/audit-and-integration.md). This mode takes precedence over every writing, signposting and style rule below.
 
-## Natural academic prose and local coherence
-- Lead each paragraph with a scientific proposition, explain the mechanism or evidence, and connect the result to the next question. Use coherent paragraphs, not checklist fragments or a sequence of “first/second/third” run statements. Structure experiments by the question answered (when, why, how, under which conditions); do not mechanically impose those labels.
-- Use established terms and define a new concept plainly at first use. Replace project slang, opaque internal labels, unnecessary Chinese-English mixing and invented technical-sounding phrases with accurate scholarly language. Keep recognized model names, metrics and mathematical symbols intact. Use the language and venue style requested by the author; do not force Nature style or English when asked for a Chinese draft.
-- Remove redundant protective endings and repeated scope caveats. Explain evaluation conventions once near setup, and material limitations at the relevant claim or in discussion. Do not delete material contrary findings, inflate novelty, or conceal uncertainty to sound confident.
-- When a style exemplar is supplied or a draft is approved, treat it as the local standard: analyze its sentence rhythm, terminology, transitions and level of technical detail; match it without copying content. Re-check adjacent paragraphs after changes. Do not “simplify” an accepted scholarly voice into colloquial prose.
-- Before release, reconcile every number, table cell, metric unit, denominator, aggregating convention, equation and reference against the correct frozen evidence, retaining unrounded source values. Check decimal precision consistently, figure asset identity, citations in first-use order where the venue requires, and obsolete version-specific terms. Repair only the affected scope and render the integrated manuscript.
+- **Read-only audit.** Return findings and proposed diffs only. Make no edits, even for obvious errors.
+- **Frozen integration.** Assemble only what was requested in a separate copy. Record and recheck hashes of the original manuscript and approved assets. Preserve figure bytes, table values, frozen data and approved layout. Never rerun experiments, resample, redraw or replace approved material.
+- **Protect the author's voice.** Never rewrite, polish, simplify or make approved prose more conservative. Never append defensive disclaimers to paragraphs. Missing signposts or stylistic preferences are outside the correction scope.
+- **Corrections require explicit permission.** Limit each change to a verified rounding or transcription discrepancy, equation numbering or cross-reference error, venue-required first-citation order error, or a demonstrable material misstatement of scientific scope. Report substantive conflicts before changing frozen text. If the evidence or authority is unclear, leave it unchanged.
+- **Itemize each diff.** Give location, exact original sentence → corrected sentence, evidence source and proposed/applied status. Use exact cells or labels for non-prose changes. Never silently repair a discrepancy.
 
-## Required narrative quality review
-For writing or polishing, perform three separate editorial passes after the evidence contract is settled, before delivery. Use [narrative-review.md](references/narrative-review.md) for practical examples and failure checks.
-1. **Confidence calibrated to evidence:** identify the strongest supported claim for every section. Express demonstrated findings in direct, affirmative academic prose with concrete comparisons, scope and quantities. Remove apologetic modifiers and self-undermining conclusions that add no factual information. Keep hedging for genuine uncertainty, not established outcomes. Never compensate for weak evidence with stronger adjectives.
-2. **Anti-defensive narrative:** distinguish an experimental condition, a real limitation and an internal audit finding. Explain relevant scope once where needed; do not end every paragraph with a concession, list what the work does not prove, or narrate failed development attempts as the paper's central contribution. If adverse evidence materially changes a claimed finding, state it plainly at that finding and interpret it; do not hide it. Use an available anti-defensive-writing skill for this pass when appropriate, without letting its advice override evidence integrity or the author's editing scope.
-3. **Logical coherence:** reconstruct the argument from introduction to conclusion; check that each scientific question motivates the corresponding mechanism, each contribution has an experiment, and each conclusion follows from evidence. For every revised paragraph, check the preceding and following sentences/paragraphs, implicit referents, terminology, logical expansion and actual causal/contrast relations. Repair missing links, misplaced evidence and abrupt topic jumps before polishing individual sentences. Transitions must carry the argument, not merely insert connector words.
+Stop after the requested audit or integration. An assessment of research directions or missing experiments also grants no writing permission.
 
-After the passes, reread the integrated text as a first-time reviewer: can the reader state the problem, why the method is needed, what was changed, how each comparison answers the problem, and what was demonstrated? If not, revise the argument rather than only replacing words. Record unresolved substantive issues separately. In audit-only mode, report these findings without rewriting approved prose; for a local revision, check the affected neighborhood rather than forcing a full-paper rewrite.
+### Writing and polishing
 
-## Lead with the contribution, not a defensive checklist
-Organize the paper around the problem, the meaningful change, the evidence for its benefit, and its scientific or application value. State demonstrated advantages directly and precisely. Do not make repeated caveats, imagined reviewer objections, or lists of what was not done the narrative spine. Use audits to establish trustworthy claims, not as the manuscript's organizing structure.
+Draft or restructure the research question, claim hierarchy and order of experiments only as requested. For language polishing, work sentence by sentence in context, preserving scientific meaning, scope, symbols and values. Match the author's accepted register, rhythm and technical detail without copying an exemplar. Keep frozen portions under the contract above. Seek intermediate approval only when requested or when a consequential ambiguity remains.
 
-Treat a reasonable, clearly specified experimental condition as a condition, not automatically as a methodological defect. Judge sufficiency against the actual claim and intended use. Do not impose universal generalization, a new blind test, cross-domain transfer, or every possible baseline as mandatory for every paper. Add a test when it resolves a consequential uncertainty in the claim; otherwise explain the scope once in the appropriate place and keep the central argument moving.
+## Evidence before claims
 
-Preserve negative results and qualifications that change interpretation. Put essential comparison conditions beside the relevant result, and consolidate broader limitations in a focused discussion rather than repeating them in the abstract, every result and conclusion. Positive presentation must not hide unfair comparisons, leakage, failed cases or unsupported extrapolation. Distinguish a defensible scoped claim from an unresolved flaw that needs repair.
+Read the relevant manuscript versions, actual method, primary sources and verified results. Identify the problem, gap, proposed mechanism, closest alternative and demonstrated benefit. Attribute borrowed components. Separate facts, interpretations, hypotheses and planned tests. Never fabricate citations, quotations, data or results, present a pending test as complete, or relabel old evidence as a new experiment.
 
-## Assess innovation by problem, change and evidence
-Recognize valuable methodological improvements, cross-domain adaptations and purposeful combinations as possible contributions; do not require every component to be invented from scratch. Identify the specific unmet problem, what is changed relative to the closest work, why that change matters, and which evidence supports the resulting benefit. Assess technical substance, insight, effectiveness and application relevance together, in light of the intended venue.
+State the strongest claim the comparison supports. An overall gain alone cannot establish a mechanism or the value of every component. Keep material negative results, failures, leakage and uncertainty beside the affected claim. Explain routine conditions once. Judge adequacy against the intended use without demanding every possible test.
 
-For an adaptation or combination, explain the nontrivial task mismatch or interaction addressed and compare with an appropriate simpler or closest alternative. Do not dismiss work merely because it uses established components, but do not label routine assembly, renaming or unchanged deployment as methodological novelty without a meaningful distinction and evidence. Attribute borrowed components accurately and distinguish demonstrated performance improvements from untested explanations of mechanism.
+If a decisive comparison is missing or unfair, flag it and prioritize a bounded, authorized repair using compatible evidence. Never use split tables, footnotes, relabeling, supplements or polished wording to hide the gap. Never select a fix on test results. If repair is blocked, state why, separate unmatched results and narrow the claim explicitly in the main text. If the central claim fails, return it for reassessment before drafting it as a finding.
 
-## Use specialist workflows when they help
-Use an available experiment-audit, research-figure, literature, document or other specialist skill when its scope helps resolve the current task. Treat these as optional focused aids, not compulsory stages for every paragraph or paper. Follow tool-specific requirements when actually using those tools. Keep local revisions proportionate and reuse already verified evidence rather than restarting every audit or adding artifacts simply because a skill exists.
+When available, consult `research-innovation-design` to reassess novelty or the contribution, and `research-experiment-audit` to qualify external baselines and verify matched comparisons. Reuse verified work, respect authorization and resource limits, and report any unavailable tools or requested skills.
 
-## Plan before prose
-1. Before drafting, define the research through-line: the problem, proposed mechanism, and claims the evidence must establish. Map every experiment group to a specific question, its comparison and the conclusion it can support; then build the section order. Do not organize the paper around whichever runs happen to be available.
-2. Specify each subsection's question, evidence and contribution to that argument.
-3. Specify each paragraph's claim, evidence, explanation and transition. Plan every table and figure's message, placement and unique role. Remove redundant displays rather than showing every run.
-4. Draft and polish section by section; verify each paragraph before integrating it. Obtain intermediate approval only when requested or when a consequential ambiguity remains. If the user wants a complete draft for final review, continue without repeated permission prompts.
+## Plan the argument and signpost the paper
 
-## Accept evidence, not a retrospective contribution
+In Full mode, use [paper-planning.md](references/paper-planning.md) before drafting. In Lite mode, plan only the affected passage. Map each question to a mechanism, comparison, evidence and justified conclusion. Give every subsection, paragraph, figure and table a distinct job.
 
-Use the contribution hypothesis and verified experiment handoff to build the paper's claim-to-evidence map. Write the strongest demonstrated contribution, explain what each comparison establishes, and distinguish mechanism evidence from overall performance and engineering diagnostics. If the central claim fails or a decisive fair comparison is missing, return that issue to design or experiment audit; rewrite only after the scientific claim has changed or its evidence is repaired. Do not use narrative polish, split tables or supplements to create novelty after the fact. Keep operational detail out of results unless it changes interpretation.
+- Build the abstract around the gap, central idea, verified result and significance. Organize related work by problem and methodological distinction. Verify the nearest work at its primary source.
+- **Component roles.** When several tools appear, distinguish the diagnostic probe (locates a mechanism, never deployed), the final deployable method (produces the operational output) and the attribution or decomposition tool (examines contributions) in the abstract, introduction and at section transitions. Describe only roles that exist and flag any change of role. Name the final method consistently. Separate required inputs from how the study obtained them.
+- **Signposting.** End the introduction with a brief roadmap. Open each core section, including Methods, Experiments and Discussion, with 2–3 sentences connecting the preceding finding or premise to the specific question the section resolves.
+- **Experimental setup.** Summarize data cleaning, calibration and annotation checks here. Keep routine engineering checks out of the core method and opening scientific finding. For multiple splits or sampled subsets, open the setup with one consolidated table of populations, selection rules, counts, denominators and uses. Refer to its labels consistently throughout the paper.
 
-## Repair evidence gaps before presentation
-Audit whether the planned comparisons actually answer the research questions under compatible data, training, input-information and evaluation conditions. When a comparison is unfair or data coverage is insufficient, prioritize feasible, bounded supplementary experiments or data collection within authorization and resource limits. Reuse valid evidence and fill the decisive gap rather than rerunning everything or expanding without a stopping criterion.
+## Decide where evidence belongs
 
-Do not use split tables, footnotes, relabeling or weaker prose as a substitute for fixing a remediable experimental mismatch. A table layout can disclose genuinely different information conditions, but cannot make them a fair head-to-head comparison. If a gap cannot be resolved, record the concrete reason, narrow the claim and disclose the remaining scope in the main text; do not present the comparison as matched. Do not invent results while work is pending, use TEST to select the fix, or conceal unfavorable outcomes.
+1. **Main text.** Default to a self-contained paper. Keep the mechanism, principal comparisons, evaluation definitions, essential reproducibility details, material limitations and all findings that change interpretation here.
+2. **Rebuttal Bank.** Archive verified secondary ablations, high-capacity tuning comparisons and sensitivity checks separately with their evidence and likely reviewer question. Promote any result that changes a claim to the main text.
+3. **Internal engineering log.** Retain run logs, script hashes, audit records, intermediate versions and reproduction files privately. Preserve original evidence even when cutting prose.
 
-## Write as a scientific paper
-- Structure the abstract around task/gap, method intuition, essential mechanism, verified evidence and significance. Avoid an inventory of experiments, opaque implementation phrases and unsupported universal superiority.
-- Organize related work by research problem and methodological distinction. Verify primary sources and closest methods, not merely citation counts. Separate algorithm names from version/checkpoint identity.
-- Explain the valuable mechanism and why it addresses the problem; include routine settings compactly in the methods or a minimal reproducibility resource when needed; do not automatically create supplementary sections for them. Keep enough detail to reproduce and critically assess the method.
-- Give the final proposed method one consistent name. Retain controlled ablations where useful but keep internal development versions and execution logs out of the narrative.
-- Distinguish external methods, adaptations, shared-input controls, ablations and privileged references. Do not hide unfavorable findings or describe shared features as independent novelty evidence.
-- Write positive, precise claims supported by results. Avoid defensive repetition, engineering jargon and claims stronger than the comparison scope. A limitation is a specific boundary, not an excuse to skip a feasible decisive experiment.
+Add supplements or appendices only for a venue requirement or a concrete need that cannot reasonably fit in the paper. Explain each item's purpose, remove duplication and meet mandatory reporting and artifact requirements. Neither private archive is an automatic submission attachment.
 
-## Do not add supplementary material by default
-Default to a self-contained paper without supplementary material or appendices. Put the content needed to understand and assess the work in the main text. Consider a supplementary item only when the venue explicitly requires it or there is a concrete necessity; do not add one merely because an experiment, audit or long record exists.
+## Review and verify
 
-- Keep the core mechanism, principal comparisons, evaluation definitions, consequential limitations and findings that change the conclusion in the main text. Do not hide adverse evidence or essential qualifications in an appendix.
-- Retain supplementary items only when they add necessary reproducibility details, a required derivation or a genuinely useful extended result that cannot fit clearly in the main text. State each retained item's distinct purpose; merge or remove redundant tables and explanations.
-- Preserve run logs, audit receipts, hashes, development versions, exhaustive intermediate outputs and repeated diagnostics in a separate internal project evidence archive, not as manuscript appendices. Retain reproduction files there; provide an external artifact package only when required or explicitly warranted. Keep essential provenance and accessible reproduction instructions in the paper or its required artifact package.
-- During revision, review main text and supplements together: remove duplication, keep references valid, and preserve original evidence files. Do not delete research records merely to shorten the manuscript.
-- Follow explicit journal/conference artifact and supplementary requirements. Concision does not justify omitting mandatory reporting, evidence needed to assess a central claim, or information needed to reproduce the result.
+For writing and polishing, apply the three passes in [narrative-review.md](references/narrative-review.md) within scope. Calibrate confidence, remove defensive repetition and check logical coherence. Reread changed paragraphs with their neighbors. Ensure the problem, change, comparison and finding are clear to a new reader.
 
-## Maintain global consistency
-Maintain a claim-to-evidence ledger, term/symbol ledger and method/data/version manifest. When a model, dataset, task scope or evaluation changes, audit abstract, equations, algorithm descriptions, figures, captions, tables and conclusions together. Do not relabel old results as a new experiment. Keep implementation histories separate from the scholarly narrative.
-
-Separate verified facts, hypotheses and planned tests. In particular, a useful multifeature model does not prove every feature group contributes, and improved output does not by itself prove what error mechanism was learned. Request focused controlled evidence where the distinction affects the paper.
-
-## Verify the full deliverable
-Render the entire manuscript; inspect every page and cross-reference. Check headings, paragraphs, references, equations, tables, captions and assets against the source so bulk edits cannot silently truncate or duplicate content. Verify quantitative statements against result artifacts. Report scientific gaps independently of writing quality; polished prose alone does not mean ready for submission.
+Verify each reported value and table cell against unrounded sources. Check precision, units, denominators, aggregation, symbols, equations and captions. Verify citation identity and order. For Full delivery, render the complete paper with the available document, PDF or LaTeX tools and inspect every page, cross-reference and asset for omissions, duplication or stale content. Report unverified checks and scientific gaps separately from prose quality.
 
 ## Improve from feedback
-At the end of each completed revision round, review explicit feedback for transferable lessons and update this skill when ongoing maintenance is authorized and the lesson is validated; record that no update is needed when the feedback is only project-specific or already covered. Keep user acceptance, technical verification and an untested proposal distinct: never promote an unaccepted new figure or draft into a proven successful design rule.
 
-Treat explicit user corrections as evidence about the requested outcome, not proof of a scientific claim. Record the concrete failure and successful correction in the project's private review record. Separate a project-specific choice from a transferable rule. When ongoing skill maintenance is authorized, consolidate transferable rules in this personal skill through the skill-management workflow; otherwise propose an update. Never copy private datasets, manuscript results, credentials, or entire conversations into reusable resources. Do not edit plugin/system skills or custom instructions. Test a revision against a fresh task and a counterexample before treating it as established; preserve the prior skill version through the supported save workflow. Prefer replacing a weak rule to accumulating repetitive cautions.
-
+- Review explicit feedback after each round. Keep author acceptance, technical verification and untested proposals distinct.
+- Keep private material out of reusable rules. Test transferable lessons on a fresh task and a counterexample.
+- Update only an authorized personal skill, preserving its previous version. Otherwise propose the change or record why none is needed. Leave system and plugin skills and custom instructions untouched.

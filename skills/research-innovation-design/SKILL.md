@@ -1,54 +1,63 @@
 ---
 name: research-innovation-design
-description: Develop and assess scientific contributions from literature, existing methods and experimental evidence. Use for finding research directions, evaluating novelty, improving a method, choosing high-value adaptations or combinations, and planning focused experiments to validate a proposed contribution.
+description: Find and evaluate research contributions, compare a method with prior work, choose a discriminating experiment and decide whether to pursue, freeze, revise or stop a candidate after exploratory results.
 ---
 
 # Research Innovation Design
 
-Find a meaningful scientific problem and a feasible way to advance it. Keep documentation in English and respond in the user's requested language, including Chinese.
+## Choose scope before proposing work
 
-## Frame the opportunity
+- **Lite mode** covers assessing whether one hypothesis is falsifiable or drafting a single stop/pivot card for a stalled line of research. Give the relevant observation, uncertainty and next decision. Skip the full card set.
+- **Full mode** covers formal project launch, complete main-table review or cross-benchmark validation. Use [contribution-cards.md](references/contribution-cards.md) to compare serious candidates and define the decision before committing resources.
 
-1. Recover the intended task, existing method, actual results, previous attempts, data and resource constraints. Distinguish untested ideas, implementation failures and empirical negative results. Do not restart rejected work without a specific reason.
-2. State the practical or scientific difficulty before proposing modules. Identify the operating assumptions that cause the difficulty and the outcome that would matter to the intended audience.
-3. Read the closest prior work and current alternatives using `research-literature-review` where needed. Compare mechanisms and information conditions, not just paper titles. Treat novelty judgments as scoped to verified literature rather than declarations that something has never been done.
+Use the requested language, including Chinese. Respect the latest scope, pause and write restrictions. A design request grants no permission to run, train, infer, download, share or change the system. Apply the same selection safeguards in both modes.
 
-## Require a decision-changing question before another run
-When a direction stalls, do not start with the previous architecture or a list of add-on modules. Use a strong published reference or simplest credible rival to identify a reproducible, consequential phenomenon; inspect the actual examples and distributions, not just average gains. Separate data/measurement limitations, existing architectural behavior, optimization and genuine information limits. For each serious explanation write a contrasting prediction and a result that would disconfirm it. Check whether existing literature or an equivalent mathematical formulation already explains the effect; use good-question if available for question framing and reviewer-level falsification.
+## Recover the question
 
-A proposed run must answer a question whose outcome changes the scientific claim or next investment. Record the most credible competing explanation, nearest published method, decisive comparison, fall-back alternative and stopping decision **before** execution. Distinguish an ideal/oracle upper bound from achievable performance. If existing evidence already discriminates the explanations, do not re-run. If a result only improves runtime, a single favorable slice or a weak internal control, do not automatically promote it to a new scientific contribution. Engineering work remains useful when it enables a genuinely new capability or supports a defined efficiency-at-equal-quality claim.
+Read the intended task, prior decisions, actual evidence, negative results and constraints. Separate untested ideas, implementation failures and empirical rejections. Identify who needs the capability, what makes it difficult and the outcome that would matter. Preserve the user's intended contribution when viable. One weak subgroup warrants diagnosis before a change of direction.
 
-Do not treat cheapness as the objective: prioritize expected scientific payoff, the probability of obtaining credible evidence and feasibility together. A small diagnostic is valuable only if it informs a path to a complete method or a meaningful finding. If a larger controlled experiment or data repair is needed and authorized, prefer that over indefinite micro-tests. When a hypothesis is rejected, explicitly close or reformulate the branch; broaden the literature and candidate methods rather than tuning the same failure repeatedly. Do not manufacture a positive narrative to meet a publication schedule.
+When progress stalls, find a reproducible phenomenon in individual cases and distributions. Compare the strongest relevant published method and the simplest credible rival. Separate measurement limits, existing method behavior, optimization and information limits. For each plausible explanation write a contrasting prediction and a result that would refute it.
 
-## Judge contributions constructively
+Use `research-literature-review` as needed to compare the closest prior work, alternative terminology and equivalent formulations. State the scope of the search. Check whether prior evidence already resolves the question.
 
-4. Recognize several legitimate contribution forms: a new mechanism, a meaningful modification, a principled combination, a task-specific adaptation, an efficient formulation, a new empirical finding, or a useful dataset/evaluation design. Existing components do not automatically invalidate innovation.
-5. Conversely, do not treat a new name, a new application label, arbitrary module stacking or a small metric increase as sufficient evidence of contribution. Identify what changes, why it addresses a real difficulty, and what useful knowledge or capability results.
-6. Assess novelty, practical significance, technical soundness and evidence separately. Do not use journal quartiles or venue prestige as mechanical novelty thresholds. Consider the target venue's scope and likely expectations without guaranteeing acceptance.
-7. Begin with the strongest supportable contribution and a path to substantiate it. Keep the user's intended methodological contribution central when viable; do not automatically replace it with an applicability-boundary study because one category loses. Use targeted diagnosis to strengthen the method first, and propose a different paper focus only when evidence and the user's goals warrant it. Do not turn assessment into a catalogue of defensive qualifications. Preserve contradictory findings and material assumptions, but place them where they clarify interpretation.
+## Freeze a post-hoc winner before further development
 
-## Set the publication contribution before implementation
+If a configuration, formula or combination wins **after inspecting multiple comparisons or ablations**, label it exactly `observed-winner (needs blind test)`. Preserve all trials, selection criteria and exposures. Stop tuning the winner and its derivatives on familiar development sets, cases or conditions. A new name, nearby coefficient or recombination does not reset exposure.
 
-Use the nearest-prior matrix and comparator inventory to write one contribution hypothesis in the form: under specified conditions, a specific change addresses a documented gap relative to the closest work and produces a measurable benefit. Write the minimum independently useful contribution, the stronger stretch contribution, the intended and fallback venue tiers when relevant, and the result or prior-art overlap that would make each claim untenable. Venue tiers are planning targets, not novelty scores or promises of acceptance.
+1. **Freeze before access.** Lock the formula, hyperparameters, inputs, preprocessing, decision thresholds, comparators, primary metric and pass or fail rule. Record the version and selection history.
+2. **Validate blind with zero tuning.** Use an independent, unexposed holdout or a fresh benchmark chosen for scientific relevance. Verify disjoint source units and no previous use for selection. Apply the frozen procedure without tuning, choosing variants or changing the endpoint after access.
+3. **Decide after validation.** Require a valid pass before considering formal adoption or broad scale-up. If no clean set exists, keep the label and seek fresh evidence. Record failures and inconclusive results. Do not shop for a favorable test, tune on revealed outcomes or call an exposed panel blind again.
 
-Before a substantial build, identify a truly comparable external method, a feasible common evaluation protocol and the cheapest falsification test, including resources and required inputs. Exploratory inspection and small pilots are allowed before the decision. If the delta is only a name, a direction reversal, a routine transplant, or an advantage supplied by extra information, redesign or stop unless a scientific or practical distinction can be tested. Hand the selected hypothesis, comparison, decision rules and fallback to `research-experiment-audit`; do not ask the manuscript stage to manufacture a contribution from finished runs.
+The freeze takes precedence over exploratory advice below. A genuinely prespecified candidate can follow its planned validation. A proposal, a development win and a blind result represent different levels of evidence.
 
-## Design a small set of valuable candidates
+## Judge the contribution
 
-8. Use [references/contribution-cards.md](references/contribution-cards.md) to compare a few genuinely different routes. For each, connect problem → change → mechanism → expected value → discriminating evidence. Include a simpler alternative and the closest established method.
-9. Prefer focused, high-return modifications when the user prioritizes submission, training cost or time. Estimate data, annotation, implementation, training and inference costs. Do not recommend a large redesign merely to appear more novel.
-10. Identify the critical assumption and the cheapest informative test before scaling. If a proposal requires unavailable data or supervision, seek a principled feasible alternative rather than quietly changing the research question.
+Write a falsifiable hypothesis connecting a documented gap, specific change from the closest work, mechanism, intended conditions and measurable benefit. Identify the minimum independently useful contribution, a stronger stretch claim and the result or prior overlap that would invalidate each.
 
-## Plan decisive validation
+Consider new mechanisms, meaningful improvements, principled combinations, task adaptations, efficiency gains, empirical findings and evaluation designs. Explain the nontrivial mismatch or interaction that makes a change useful. Credit inherited components. Renaming, arbitrary stacking, routine transfer or an advantage from extra information alone cannot establish methodological novelty.
 
-11. Design experiments around claims before drafting the paper. State which question each experiment resolves, its controls, data split, metrics and interpretation. Use matched inputs/training budgets where the claim requires them; explicitly account for additional information when it is part of the comparison.
-12. Separate feature usefulness, representation choice, correction mechanism and overall performance. Include targeted ablations and a strong direct alternative so a gain cannot be attributed to an unexamined advantage. Do not require every possible ablation when a smaller set discriminates the mechanisms.
-13. Choose data and stress conditions from the intended application and hypotheses, not by searching for datasets where the method wins. Fix selection procedures on training/development data and preserve an independent test. Apply comparable tuning effort to competitive baselines.
-14. If a claim lacks adequate evidence, first consider feasible supplementary experiments, corrected implementation or necessary data collection. Do not conceal the gap with unusual table divisions, renamed baselines, selective reporting or excessive supplements. If the test contradicts the hypothesis, revise the scientific explanation or method and report the result honestly.
-15. Hand detailed execution and independent verification to `research-experiment-audit`. Keep resource-intensive runs, downloads, external sharing and system changes within the user's authorization. A proposal is not an executed or validated experiment.
+Assess novelty, scientific or practical significance, technical soundness and evidence separately. Treat venue fit and fallback targets as planning decisions. Prestige and journal tiers do not measure novelty or guarantee acceptance. Distinguish achievable performance from an oracle bound. A runtime gain can matter if it enables a capability or supports a defined efficiency claim at equal quality.
 
-## Turn the result into a contribution
+## Choose a test that changes a decision
 
-16. Label candidates as proposed, implemented, supported, unsupported or unresolved, based on actual evidence. Distinguish best observed configuration from a claim of universal superiority.
-17. Write a concise contribution statement explaining the addressed problem, meaningful change and demonstrated value. Cite inherited methods. Use `evidence-led-manuscript` for the full article and `research-figure-workflow` for diagrams; supply a mechanism/evidence handoff instead of duplicating those skills.
-18. Maintain a short decision record of tested ideas, outcomes and reasons for selection. Preserve negative findings so later revisions do not repeat failed work. Update the reusable skill through the personal-skill workflow when feedback reveals a general lesson; keep private results, credentials and unpublished project details out of shared skill files.
+Compare a few genuinely different routes by scientific payoff, chance of credible evidence and feasibility. Estimate data, annotation, implementation, training and inference costs. Prefer a focused change when time or resources are tight. If necessary inputs are unavailable, seek a principled alternative while preserving the question.
+
+Before a substantial build, specify the nearest comparable external method, a feasible shared protocol, the strongest rival explanation, the smallest informative falsification test, a fallback and a stopping decision. State which outcome would change the claim or next investment. Reuse decisive existing evidence. Choose an authorized, informative repair over repeated miniature tests.
+
+Choose populations and stress conditions from the intended use. Separate feature value, representation, proposed mechanism and overall performance through targeted controls and a strong direct alternative. Avoid exhaustive ablations when a smaller set distinguishes the explanations. Declare additional information and address actual comparison gaps before presenting a result.
+
+Hand the selected hypothesis, rival, decision rule and fallback to `research-experiment-audit` for baseline admission, symmetric tuning, preflight before any pilot, training or inference, and independent metric checks.
+
+## Decide, stop or pivot
+
+Label candidates as proposed, implemented, supported, unsupported or unresolved. Retain the special freeze label for any pending observed winner. Give the strongest supported contribution, its scope and material contrary findings. Never turn selective reporting, split tables or polished wording into evidence.
+
+When a hypothesis fails, use the stop/pivot card to close it or define a scientifically different question. Broaden the literature and candidate mechanisms if needed. Preserve failed attempts and their reasons. Reopen a rejected direction only when new evidence changes the decision.
+
+Record the decision and its evidence privately. Pass verified claims to `evidence-led-manuscript` and mechanism details to `research-figure-workflow` when needed. Keep private results, credentials and unpublished details out of shared skills.
+
+## Improve from feedback
+
+- Review explicit feedback after each round. Keep author acceptance, technical verification and untested proposals distinct.
+- Keep private material out of reusable rules. Test transferable lessons on a fresh task and a counterexample.
+- Update only an authorized personal skill, preserving its previous version. Otherwise propose the change or record why none is needed. Leave system and plugin skills and custom instructions untouched.
