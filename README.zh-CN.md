@@ -8,14 +8,16 @@
 
 五个 Skill 均支持 **Lite** 和 **Full**。Lite 用于单点核查、局部修改或小型探针，Full 用于系统综述、正式立项、全稿审计或整套图件。模式决定检查范围，修改原稿和启动实验仍分别需要授权。
 
-| 场景 | 关键规则 |
+| 场&nbsp;景 | 关键规则 |
 | --- | --- |
-| 选定方法 | 事后从多组对照中选出的配置标记为 `observed-winner (needs blind test)`，停止在熟悉的数据上微调。冻结公式与超参数，在未曝光的独立留出集或新基准上通过[零调参盲测](skills/research-innovation-design/references/contribution-cards.md)后，方可考虑立项或扩跑。 |
-| 启动或恢复实验 | 训练、推理和先导实验均须先过 5 分钟 [Preflight Gate](skills/research-experiment-audit/references/protocol-and-audit.md)，检查数据覆盖与完整性、写入与缓存边界、内存与分页风险、运行环境与算力冲突。Lite 探针同样适用。 |
-| 公平比较 | 主表实行双向对称调参，统一调参预算或锁定容量。外部基线须充分训练，任何一方都不能单独增加搜索机会。结果须独立复算。 |
-| 审核定稿 | [只读审计](skills/evidence-led-manuscript/references/audit-and-integration.md)只报告问题并逐条列出修改建议。冻结集成保留已批准的原文和图表，未经授权不改写。 |
-| 归档证据 | 正文应能独立读懂，保留关键对比与影响结论的不利结果。已核实的次要分析进入 [Rebuttal Bank（审稿备查库）](skills/evidence-led-manuscript/references/paper-planning.md)，运行日志与哈希留在内部工程档案。 |
-| 修改图件 | 统一数值精度，核对图、正文公式与表头的符号，验证可编辑性。每次重绘或调整结构都要交付[图注与正文引图句 Diff](skills/research-figure-workflow/references/planning-and-review.md)。 |
+| 选型 | 冻结胜出方案的公式和超参数，通过[独立零调参盲测](skills/research-innovation-design/references/contribution-cards.md)后再考虑立项或扩跑。 |
+| 预检 | 训练、推理或先导实验前做 5 分钟 [Preflight Gate](skills/research-experiment-audit/references/protocol-and-audit.md)，核查数据、缓存、内存与算力。 |
+| 调参 | 双向对称调参，统一预算或锁定容量。充分训练基线，独立复算。 |
+| 审计 | [只读审计](skills/evidence-led-manuscript/references/audit-and-integration.md)只列问题和建议，冻结集成保留定稿与图表。 |
+| 归档 | 正文保留关键结果，次要分析存入 [Rebuttal Bank](skills/evidence-led-manuscript/references/paper-planning.md)，日志与哈希内部留存。 |
+| 绘图 | 核对精度、图表与公式符号，验证可编辑性。重绘或改结构须附[图注与引图句 Diff](skills/research-figure-workflow/references/planning-and-review.md)。 |
+
+事后胜出方案标记为 `observed-winner (needs blind test)`，不再用原开发集微调。
 
 这些说明依赖助手可用的工具，不保证算法创新、实验成功或论文录用。
 
@@ -56,6 +58,14 @@ git clone https://github.com/youdiandai/research-workflow-skills.git
 - 用 `$research-figure-workflow` 核对数值精度、图注与数学符号，保留原稿。
 
 其他支持相同技能格式的助手也可使用。工具可用性取决于宿主环境，本仓库不包含实验数据、模型权重、第三方插件或运行环境。
+
+## 核心原则
+
+- 科学价值优先。选择最能影响决策的可行实验。
+- 证据先行。查阅原文，独立验证，保留重要负面结果，不编造数据或引文。
+- 据实表达。直陈已证实的优势，说明局限，避免反复自辩。
+- 尊重作者授权。区分重构、润色、审计和集成，保护定稿、图表与结果档案。
+- 支持复现。记录决策、来源、协议、配置与证据，私有资料留在项目内。
 
 ## 贡献和许可
 

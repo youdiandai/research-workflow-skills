@@ -16,7 +16,7 @@ Classify each qualification by what the reader needs to know.
 - **Material limitation.** State the effect of missing data, leakage, unfair comparisons, failed cases or contrary results beside the affected claim. Consolidate broader implications in the discussion.
 - **Internal audit detail.** Keep checksums, execution history and routine safeguards with reproduction records. Explain a repair in the paper when it changes the scientific interpretation.
 
-Remove repeated concessions that add no information. Preserve a qualification that changes what the reader may infer, even if it interrupts a favorable story. Never hide adverse evidence in a private archive. If available, use `anti-defensive-writing` for this pass when helpful. Evidence and the editing contract take priority.
+Remove repeated concessions that add no information. Preserve a qualification that changes what the reader may infer, even if it interrupts a favorable story. Never hide adverse evidence in a private archive. Evidence and the editing contract take priority.
 
 ## Pass 3. Logical coherence
 

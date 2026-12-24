@@ -7,7 +7,7 @@ description: Find and evaluate research contributions, compare a method with pri
 
 ## Choose scope before proposing work
 
-- **Lite mode** covers a single question, a 15-minute probe or a one-table recalculation. Give the relevant observation, uncertainty and next decision. Skip the full card set.
+- **Lite mode** covers assessing whether one hypothesis is falsifiable or drafting a single stop/pivot card for a stalled line of research. Give the relevant observation, uncertainty and next decision. Skip the full card set.
 - **Full mode** covers formal project launch, complete main-table review or cross-benchmark validation. Use [contribution-cards.md](references/contribution-cards.md) to compare serious candidates and define the decision before committing resources.
 
 Use the requested language, including Chinese. Respect the latest scope, pause and write restrictions. A design request grants no permission to run, train, infer, download, share or change the system. Apply the same selection safeguards in both modes.
@@ -18,7 +18,7 @@ Read the intended task, prior decisions, actual evidence, negative results and c
 
 When progress stalls, find a reproducible phenomenon in individual cases and distributions. Compare the strongest relevant published method and the simplest credible rival. Separate measurement limits, existing method behavior, optimization and information limits. For each plausible explanation write a contrasting prediction and a result that would refute it.
 
-Use `research-literature-review` as needed to compare the closest prior work, alternative terminology and equivalent formulations. State the scope of the search. Check whether prior evidence already resolves the question. Use `good-question` when available for focused falsification.
+Use `research-literature-review` as needed to compare the closest prior work, alternative terminology and equivalent formulations. State the scope of the search. Check whether prior evidence already resolves the question.
 
 ## Freeze a post-hoc winner before further development
 

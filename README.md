@@ -63,20 +63,11 @@ You can also use the skill folders with an assistant that supports the same `SKI
 
 ## Example prompts
 
-**A citation check**
-> Use `$research-literature-review` in Lite mode. Verify this citation against the original publication and identify the evidence for the claim.
-
-**A stalled research direction**
-> Use `$research-innovation-design`. Read the existing results and relevant papers. Identify a scientifically meaningful, falsifiable problem, the strongest counterexplanation, and the experiment that would change our decision.
-
-**A fair experimental comparison**
-> Use `$research-experiment-audit`. Check the closest published baseline, data and split, matched inputs and training budget, and recompute results. Distinguish incomplete diagnostics from complete external comparisons.
-
-**A manuscript revision**
-> Use `$evidence-led-manuscript`. Preserve the scientific meaning and verified results. Improve academic confidence, remove unnecessary defensive phrasing, and repair sentence, paragraph, and section continuity. Do not overwrite my original draft.
-
-**A figure revision**
-> Use `$research-figure-workflow` in Lite mode. Align label precision and symbols with the paper. Show the caption and in-text changes without editing the approved draft.
+- Use `$research-literature-review` in Lite mode to verify one citation and locate the supporting passage in the original paper.
+- Use `$research-innovation-design` to assess whether a candidate selected during exploration is ready for a blind test.
+- Use `$research-experiment-audit` in Lite mode to recompute one table without starting training or inference.
+- Use `$evidence-led-manuscript` for a read-only audit of the final draft. Check the numbers against the evidence and list proposed changes.
+- Use `$research-figure-workflow` to check numeric precision, captions and mathematical notation. Leave the original draft unchanged.
 
 ## Principles
 
