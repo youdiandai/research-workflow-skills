@@ -1,25 +1,50 @@
-# Contribution Cards
+# Contribution cards
 
-Create a compact card for each serious candidate, not a long list of speculative modules.
+Use only relevant fields in Lite mode. In Full mode make one card per serious route. Keep a decision record even when no run is needed.
 
-- **Problem:** Who needs the capability, and what specific difficulty prevents it?
-- **Closest prior work:** What already solves part of the problem? What is inherited?
-- **Proposed change:** What exactly differs, and why is that difference necessary?
-- **Mechanism:** What causal or mathematical explanation predicts a benefit?
-- **Value:** Accuracy, efficiency, robustness, usability, scientific insight or another measurable outcome.
-- **Evidence needed:** Which matched baseline and discriminating experiment test the explanation?
-- **Alternative explanation:** What simpler change could produce the same gain?
-- **Feasibility:** Data/access, supervision, implementation effort, training and inference cost.
-- **Smallest informative test:** A development-only check that can reject an unpromising direction early.
-- **Decision:** Pursue, revise, defer or stop, with reason and observed evidence.
+## Candidate card
 
-## Examples of evaluation logic
+| Field | Decision |
+| --- | --- |
+| Problem | Who needs the capability, what fails and under which conditions? |
+| Closest work | What is inherited or equivalent? Which difficulty remains? |
+| Change and mechanism | What changes and why should it help? |
+| Rival explanation | Could a simpler change explain the observation? Where do predictions differ? |
+| Value | Which measurable benefit, capability or insight matters? |
+| Contribution | What are the minimum and stretch claims? What would defeat each? |
+| Feasibility | Which data, access, supervision, implementation effort, compute and time are required? |
+| Decisive test | Which comparator, population, outcome and rule distinguish explanations? |
+| Decision | Pursue, freeze, revise, defer or stop. Record evidence, costs, fallback and owner. |
 
-A known calibration model adapted to a new sensing task may be a contribution when the task creates a distinct ambiguity, the adaptation resolves it and appropriate experiments establish the benefit. Merely changing the dataset name is not the same contribution.
+For a combination, compare the components alone and the simplest combination before attributing gains to their interaction. For an adaptation, test whether the change resolves a specific mismatch. Retain trade-offs.
 
-Combining familiar components can be valuable when their interaction addresses a defined failure mode. Compare against the components alone and a simple combination before attributing gains to the proposed interaction.
+## Selection history and blind validation
 
-A method can be useful without leading every metric. Identify the actual advantage and trade-off from results rather than hiding failures or assuming that narrower claims alone repair missing evidence.
+If inspection of multiple comparisons or ablations determined the winning formula or configuration, mark it `observed-winner (needs blind test)`. Stop tuning it or its derivatives on familiar development data or scenarios, including small exploratory probes.
+
+| Record | Required evidence |
+| --- | --- |
+| Discovery | All alternatives inspected, selection metric, choice and exposed sources |
+| Freeze | Exact formula, version, hyperparameters, inputs, preprocessing, fitting rule, seeds, thresholds and time of lock |
+| Blind panel | Independent unexposed holdout or fresh benchmark, source-unit disjointness and exposure audit |
+| Decision rule | Comparator, metric, failure policy and acceptance criterion declared before access |
+| Execution | Verify the lock. Apply the frozen protocol with zero tuning. Record coverage, deviations, evidence source and first exposure. |
+
+Choose the panel for scientific relevance. Check eligibility from metadata without viewing outcomes. Reshuffling or relabeling familiar sources cannot restore independence. Without a clean panel, keep the candidate frozen.
+
+- **Pass.** Only a valid blind pass allows consideration of formal adoption or broad scale-up. Limit claims to the verified scope.
+- **Fail.** Preserve the failure and close the unsupported claim. Never keep trying benchmarks until one passes.
+- **Inconclusive or invalid.** Retain the pending label and explain the gap. A revised candidate needs a fresh lock and independent evaluation. Never tune on revealed outcomes.
+
+**Example.** A winner selected from an exploratory comparison needs the freeze even with equal budgets. A prespecified rule evaluated once under its original criterion remains prespecified. Selecting a different winner after seeing results changes its status.
 
 ## Stop/pivot card
-Phenomenon and prevalence | strong existing comparator | rival explanations and opposite predictions | prior equivalence/closest work | decisive outcome | no-run reason or required experiment | decision: pursue / revise / close / broaden literature | unresolved question and owner. If the best current result is merely engineering improvement, state what new scientific claim a further experiment would establish, or stop that line. A negative result can motivate a scientifically different question; it does not authorize repeating variants of a rejected hypothesis.
+
+| Question | Record |
+| --- | --- |
+| What persists? | Phenomenon, prevalence, affected conditions and strongest comparator |
+| What competes? | Rival explanations, opposing predictions, closest work and mathematical equivalence |
+| What would decide? | Decisive outcome, existing evidence, reason to avoid another run or the missing test |
+| What changes next? | Pursue, revise, close or broaden the search. Give the reason, unresolved question and owner. |
+
+For an engineering gain, state which scientific claim another test could establish. Stop if no outcome changes a decision. Preserve negative findings and pursue a new question only if it differs scientifically.
