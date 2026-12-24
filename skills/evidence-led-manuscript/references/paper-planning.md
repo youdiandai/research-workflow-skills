@@ -20,3 +20,7 @@ For every scientific change list affected abstract statements, method assumption
 ## Feedback conversion
 Convert “sounds like a run log” into evidence-led paragraph structure and keeping essential settings concise while moving execution logs to the separate evidence archive, not automatically to submission supplements. Do not suppress essential settings or adverse evidence in the name of style.
 
+## Edit scope and release checklist
+Authoritative draft | requested mode (restructure / polish / audit-integration) | allowed text edits | protected assets/results | requested language & style | tracked-change requirement | new version.
+For audit-only: location | original text/value | authoritative evidence | proposed minimal correction | actual change | preservation check. Keep stylistic proposals separate and do not apply without authorization.
+For prose revision: paragraph purpose | proposition | evidence | mechanism | transition | defined term | substantive boundary. Re-read adjacent paragraphs and unify notation rather than performing blanket word substitution.
