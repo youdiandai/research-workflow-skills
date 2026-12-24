@@ -13,6 +13,11 @@ Build a reliable account of what is known and where useful research could go. Ke
 2. Define inclusion criteria and a compact search plan before collecting papers. Cover foundational work, recent advances, closest competitors, alternative explanations and relevant negative results. Search neighboring terminology and fields, not only the proposed method's name.
 3. For requests such as 50–100 papers, aim for broad, relevant coverage without padding the count. Report verified unique works separately from candidate leads. Deduplicate preprint and published versions, recording substantive version differences.
 
+## Extract literature that changes research decisions
+For a stalled project, organize the search around the demonstrated failure and rival explanations, plus mechanisms from adjacent fields that could address it (including loss design, attention, representation, supervision and inference where relevant). Do not limit the search to one incumbent algorithm. When the user requests a full-text count, count only unique papers whose requested full text, methods, experiments and relevant ablations were actually read; distinguish all candidate leads, inaccessible works and partial readings. Do not inflate the count through duplicate versions or abstracts.
+
+For each serious transferable method, record the specific component or idea, the original evidence location (section/table/figure), assumptions, whether the current method already implements an equivalent mechanism, what must differ, a predicted discriminating outcome, and the practical path to testing. Rank by scientific value and probability of resolving the bottleneck, not ease of module insertion. Preserve a citation-ready synthesis for introduction/related work as well as notes on candidate experiments. If Zotero import is requested, deduplicate, import only verified records and check the resulting collection/keys rather than claiming success from a generated RIS file. Preserve exact citation metadata; use venue-quality filters requested for the project without mistaking them for proof of suitability.
+
 ## Retrieve and verify
 
 4. Use current search tools and primary sources: publisher pages, proceedings, author manuscripts, institutional repositories, official code and dataset pages. Use secondary summaries to discover leads, not as substitutes for reading technical claims.

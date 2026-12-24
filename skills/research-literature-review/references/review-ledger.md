@@ -24,3 +24,6 @@ Use only fields needed for the review; a small review does not need a large data
 ## Handoff
 
 Provide a thematic synthesis, verified references, nearest-work comparison and a short list of research questions. For each direction, identify supporting evidence, likely value, uncertain assumptions and the smallest useful feasibility check. Do not equate the absence of a paper in the search with proof that no such paper exists.
+
+## Transfer and writing ledger
+Problem linked to observed evidence | paper method/experiment location | transferable mechanism | inherited or already implemented equivalent | necessary change | expected benefit and falsifier | practical readiness | reading depth | citation-ready paraphrase | Zotero entry status. Mark planned, tried, supported, rejected separately.

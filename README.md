@@ -1,44 +1,89 @@
 # Research Workflow Skills
 
-Five complementary skills for literature research, contribution design, experiments, manuscript writing and editable scientific figures. Instructions and metadata are in English; outputs follow the requested language, including Chinese.
+[中文说明](README.zh-CN.md) · [0BSD license](LICENSE) · [Contributing](CONTRIBUTING.md)
+
+Five interoperable, evidence-led skills for AI-assisted scientific research: literature review, scientific contribution design, experimental validation, manuscript writing, and publication-quality figures.
+
+Research agents can conduct many experiments without answering a meaningful scientific question, or polish a manuscript until its contribution becomes obscured by defensive language. This collection is designed to help researchers make decisions that advance a publishable research argument: discover a testable problem, compare fairly with prior work, verify the evidence, and communicate the result clearly.
+
+## What the skills address
+
+- **Scientific direction:** distinguish a reproducible, important phenomenon from routine engineering improvements; compare plausible explanations and select a decision-changing experiment.
+- **Literature:** read the technical evidence, identify closest prior work and transferable mechanisms, and accumulate accurate references and writing material.
+- **Experiments:** establish strong runnable external comparisons, adequately trained controls, consistent data and evaluation protocols, and independent result checks.
+- **Writing:** present supported contributions with confident, rigorous academic prose; eliminate unnecessary defensive expression and repair the logical continuity of the scientific argument.
+- **Figures:** produce accurate, editable, publication-ready visual explanations and preserve approved assets during revisions.
+
+The skills are model-agnostic instruction folders. They operate with an assistant's available tools and are not a guarantee of novelty, experimental success, research integrity, or publication acceptance.
 
 ## Skills
 
-| Skill | Purpose |
-| --- | --- |
-| `research-literature-review` | Search and verify primary literature, synthesize themes and produce accurate references. |
-| `research-innovation-design` | Develop meaningful improvements, adaptations and combinations with focused validation. |
-| `research-experiment-audit` | Plan, execute and verify comparisons, ablations and reproducible experiments. |
-| `evidence-led-manuscript` | Build contribution-led papers from section-to-paragraph plans and verified evidence. |
-| `research-figure-workflow` | Plan and review publication-quality scientific figures with editable objects. |
-
-Use the skill relevant to the current question. The five skills cooperate through concise evidence handoffs; they do not require five compulsory stages for every task. They support strong positive scientific presentation without inventing evidence or hiding consequential negative findings.
-
-## Publication-first handoffs
-
-| Stage | Decision it owns | Handoff |
+| Skill | Use it when you need to… | Main output |
 | --- | --- | --- |
-| Literature review | What is already done, and what is fairly comparable? | Closest-prior mechanism matrix and external baseline readiness. |
-| Innovation design | What would be a publishable contribution, what would refute it, and is it feasible? | Minimum and stretch claims, applicable venue targets, cheap falsification test and stop rule. |
-| Experiment audit | Does the external baseline run, is the protocol fair, and do the results support the claim? | Runnable baseline check, matched evaluation and independently checked claim-to-result map. |
-| Manuscript | What can the evidence support, and how should it be explained? | Contribution-led paper, with unverified claims sent back to design or experiments. |
+| [research-literature-review](skills/research-literature-review/SKILL.md) | Search, read, verify and compare scientific papers | Evidence map, closest prior work, verified references, candidate mechanisms |
+| [research-innovation-design](skills/research-innovation-design/SKILL.md) | Find or reassess a scientific question or contribution | Falsifiable hypothesis, alternatives, decision criteria and experiments |
+| [research-experiment-audit](skills/research-experiment-audit/SKILL.md) | Design, resume, compare, or independently verify experiments | Runnable comparison, matched protocol, result audit and claim-to-evidence map |
+| [evidence-led-manuscript](skills/evidence-led-manuscript/SKILL.md) | Draft, restructure, polish or audit a paper | Coherent contribution-led manuscript, precise empirical claims and revisions |
+| [research-figure-workflow](skills/research-figure-workflow/SKILL.md) | Design or revise academic figures and diagrams | Scientifically accurate editable figures, consistent captions and previews |
 
-Use the figure workflow when visual evidence or an editable method diagram is needed; it is not a separate approval gate. Narrow revisions can consume existing handoffs rather than restarting the workflow.
+Each skill is self-contained, with focused resources in `references/` and optional UI metadata in `agents/`. Use one skill for a narrow task, or combine the five for a complete research workflow.
 
-## Installation
+## How the workflow connects
 
-Clone or download this private repository using an authorized account. Copy the five folders inside `skills/` into the skills directory supported by your assistant, retaining each folder name and its `references/` and `agents/` files. For Codex installations using the standard personal directory, this is `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. Back up existing folders before replacing an installed version. Reload the assistant's skill inventory as required by your client.
+```mermaid
+flowchart TD
+    A[Literature: evidence and nearest prior work] --> B[Innovation: scientific question and contribution]
+    B --> C[Experiments: discriminating tests and fair comparisons]
+    C --> D[Manuscript: verified evidence and scholarly narrative]
+    C -->|Hypothesis rejected or evidence insufficient| B
+    B -->|Missing prior-work evidence| A
+    C --> E[Figures: visual evidence and mechanism]
+    E --> D
+    D -->|Decisive evidence gap| C
+```
 
-You may install one folder independently or all five together. Invoke a skill by its name, for example `$evidence-led-manuscript`, or allow a compatible assistant to select it automatically. This repository is a collection of skill folders, not an extension-marketplace plugin.
+A workflow stage should change a research decision or complete an authorized deliverable. These are not five mandatory approvals for every task. When evidence is sufficient, proceed without unnecessary re-testing; when a claim fails, revise or close it rather than inventing a stronger narrative.
 
-## Dependencies
+## Install with Codex
 
-No Python packages or executable installers are included. The workflows use the tools available in their host: literature search for current evidence, document/rendering tools for manuscript verification, and appropriate editable-vector or presentation tools for figures. Missing capabilities must be reported rather than simulated. Cross-skill references refer to the other folders in this repository; specialist external plugins are optional and are not bundled.
+1. Clone or download this repository:
 
-## Maintenance and privacy
+   ```bash
+   git clone https://github.com/youdiandai/research-workflow-skills.git
+   ```
 
-Keep reusable methodological lessons here, and retain private manuscripts, results, credentials, dataset paths and execution logs in their project. Changes should preserve prior versions, validate local references and be tested on a relevant task. Publishing or widening repository visibility requires separate authorization.
+2. Copy the five individual folders from `research-workflow-skills/skills/` into your Codex personal skills directory: `$CODEX_HOME/skills` or, if unset, `~/.codex/skills`. Keep the folder names, `SKILL.md`, references and agent metadata together. On Windows, the default is `%USERPROFILE%\.codex\skills`.
+3. Back up or review any installed copies before replacing them. Reload the assistant's skill inventory or start a new conversation.
+4. Invoke a specific skill with `$skill-name` (e.g. `$evidence-led-manuscript`), or let the assistant select an applicable skill.
 
-## Licensing
+You can also use the skill folders with an assistant that supports the same `SKILL.md` convention. Exact discovery and invocation behavior depends on the host. The repository includes no executable installer, training code, research data, or model weights. External literature, document, rendering and reference-management tools are optional capabilities; the skills must report unavailable capabilities accurately.
 
-No open-source license is included. This private collection does not bundle third-party skill source text or default icons of unverified provenance. Choose an explicit license before distributing it as an open-source project.
+## Example prompts
+
+**A stalled research direction**
+> Use $research-innovation-design. Read the existing results and relevant papers. Identify a scientifically meaningful, falsifiable problem, the strongest counterexplanation, and the experiment that would change our decision.
+
+**A fair experimental comparison**
+> Use $research-experiment-audit. Check the closest published baseline, data and split, matched inputs and training budget, and recompute results. Distinguish incomplete diagnostics from complete external comparisons.
+
+**A manuscript revision**
+> Use $evidence-led-manuscript. Preserve the scientific meaning and verified results. Improve academic confidence, remove unnecessary defensive phrasing, and repair sentence, paragraph, and section continuity. Do not overwrite my original draft.
+
+**A figure revision**
+> Use $research-figure-workflow. Produce an editable architecture diagram consistent with the actual method, equations and captions; do not invent modules or measurements.
+
+## Principles
+
+- Scientific value over activity volume. Prefer the most informative feasible work, not simply the cheapest repeated test.
+- Evidence before claims. Read original sources, use independent evaluation, preserve material negative findings, and never invent data or citations.
+- Strong writing without overclaiming. Be direct about demonstrated strengths; explain real limitations without making the paper defensive.
+- Respect author control. Separate scientific restructuring, polishing, audit and layout integration; preserve approved text, figures and result archives unless the author requests changes.
+- Maintain reproducibility: record the research decision, sources, protocol, configuration, and evidence, while keeping private project materials outside reusable skills.
+
+See [the narrative review guide](skills/evidence-led-manuscript/references/narrative-review.md) for concrete polishing checks and examples.
+
+## Contributions and license
+
+Feedback, improvements and reproducible examples are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Keep real research data, unpublished manuscripts, credentials, private paths and personal conversation logs out of contributions.
+
+The original skill instructions and documentation in this repository are licensed under the [BSD Zero Clause License (0BSD)](LICENSE), an [OSI-approved permissive license](https://opensource.org/license/0BSD). You may use, copy, modify and redistribute them, including commercially, without an attribution or copyleft condition. No warranty is provided. Separately installed tools and third-party resources remain subject to their own licenses.

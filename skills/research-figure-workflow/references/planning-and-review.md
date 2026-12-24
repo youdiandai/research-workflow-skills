@@ -15,3 +15,6 @@ For each stage record: artifact version; unresolved scientific question; visual 
 ## Feedback conversion
 Example: “the training part looks added afterward” becomes a rule to share consistent model and input representations across training/inference, not a universal requirement for a particular two-row layout. “The car is unclear” becomes a recognizable-object check, not a requirement to draw cars in unrelated papers.
 
+## Figure provenance and frozen integration
+- Source pool, selection rule, sample IDs (project record only), per-example direction of effect, common masks and colorbar meaning. Label illustrative examples rather than implying representative rates.
+- Accepted figure asset digest, panel/caption/正文 cross-reference mapping, permitted changes, new-version output, verification of native editability and final rendering.

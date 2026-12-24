@@ -22,3 +22,6 @@ Original failure; preserved artifacts; numerical versus scientific change; revis
 ## Feedback conversion
 Generalize a useful comparison or leakage check without exporting project-specific scores, hidden data, private file paths or identities. Re-test rules against cases with different information assumptions.
 
+## Continuation admission record
+Prior result and artifact | current branch | latest user scope and operation limits | competing explanation | decision affected | required complete population | missing evidence and repair | own/other task identity | actual allowed execution | result or blocker | next decision.
+Example behavior: a requested complete vehicle-and-pedestrian comparison must not silently become vehicles-only when an intermediate file is missing. A read-only manuscript audit must never trigger new inference or training. A 1% change under a different training budget is not automatically method evidence.
