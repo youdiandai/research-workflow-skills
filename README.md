@@ -12,7 +12,7 @@ Research agents can conduct many experiments without answering a meaningful scie
 - **Literature:** read the technical evidence, identify closest prior work and transferable mechanisms, and accumulate accurate references and writing material.
 - **Experiments:** establish strong runnable external comparisons, adequately trained controls, consistent data and evaluation protocols, and independent result checks.
 - **Writing:** present supported contributions with confident, rigorous academic prose; eliminate unnecessary defensive expression and repair the logical continuity of the scientific argument.
-- **Figures:** produce accurate, editable, publication-ready visual explanations and preserve approved assets during revisions.
+- **Figures:** inspect actual figures in closely related leading publications before designing; produce accurate, editable, publication-ready visual explanations, with a [publication visual grammar guide](skills/research-figure-workflow/references/publication-visual-grammar.md) and an optional [Matplotlib style profile](skills/research-figure-workflow/assets/ieee-publication.mplstyle). Preserve approved assets during revisions.
 
 The skills are model-agnostic instruction folders. They operate with an assistant's available tools and are not a guarantee of novelty, experimental success, research integrity, or publication acceptance.
 
