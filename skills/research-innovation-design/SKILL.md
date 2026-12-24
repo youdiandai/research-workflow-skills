@@ -54,4 +54,10 @@ Label candidates as proposed, implemented, supported, unsupported or unresolved.
 
 When a hypothesis fails, use the stop/pivot card to close it or define a scientifically different question. Broaden the literature and candidate mechanisms if needed. Preserve failed attempts and their reasons. Reopen a rejected direction only when new evidence changes the decision.
 
-Record the decision and its evidence privately. Pass verified claims to `evidence-led-manuscript` and mechanism details to `research-figure-workflow` when needed. Keep private results, credentials and unpublished details out of shared skills. Generalize validated feedback only under authorized maintenance.
+Record the decision and its evidence privately. Pass verified claims to `evidence-led-manuscript` and mechanism details to `research-figure-workflow` when needed. Keep private results, credentials and unpublished details out of shared skills.
+
+## Improve from feedback
+
+- Review explicit feedback after each round. Keep author acceptance, technical verification and untested proposals distinct.
+- Keep private material out of reusable rules. Test transferable lessons on a fresh task and a counterexample.
+- Update only an authorized personal skill, preserving its previous version. Otherwise propose the change or record why none is needed. Leave system and plugin skills and custom instructions untouched.

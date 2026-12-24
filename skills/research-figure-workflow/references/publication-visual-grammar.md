@@ -2,6 +2,8 @@
 
 Use for scholarly manuscript figures, not presentation slides or dashboards. The following compact IEEE/CV-style profile reflects one effective publication style for technical work; the venue guide, reproducible evidence, accessibility and explicit author choices override its defaults. These are design conventions, not a claim that every IEEE, ACM or Nature venue mandates them.
 
+**Optional domain examples.** The computer vision and machine learning examples below, including feature maps, spatial crops, depth grids and error overlays, apply only to studies that use them. Other disciplines should use their own observations and representations.
+
 ## 0. Reference-driven visual study (before rendering)
 For a new or substantially redesigned manuscript figure, use the literature review workflow or primary-source retrieval to find a focused set of relevant high-quality papers (usually 3–5 representative works, adjusted to access and the task). Prioritize the intended publication venue, closely related research questions, modern best-practice visual explanations and established influential examples; verify venue, year and any claimed influence. Do not require a fixed citation count or assume prestige proves good design. Look at the actual figures and captions in the paper PDF/full text at readable scale, including layout in the journal page, not just a text description or abstract.
 
@@ -60,6 +62,6 @@ For a new or redesigned figure, verify:
 3. Output: vector PDF with embedded fonts where compatible; SVG or other editable vector source and reproducible plot script when requested; 300 dpi PNG at declared physical dimensions as a conventional publication default (check venue requirements). Embed authentic raster photo/depth assets appropriately; avoid rasterizing text or data curves inadvertently. Prefer native editable document objects for architecture diagrams when the author wants manual edits, and test text/node/arrow editability separately. Verify actual export size/format, PDF page count and font embedding, openability and figure IDs. Do not promise byte-identical reproduction unless repeated outputs were actually compared under controlled environment/metadata.
 4. Integration: update panel numbers, caption (including sign, sample rule and scope), text citations and provenance together in a separate version. If author approved the existing figure and asked only for integration, preserve its bytes and underlying data; no redraw or new prediction. Produce an offline preview when requested and wait for visual approval if the user asks for review before integration.
 
-## Example diagnostic scenarios (hypothetical)
+## Optional domain examples for diagnosis (hypothetical)
 - A resolution response curve, rescue/loss counts and true crop overlays together can show an observed failure pattern. They illustrate different aspects; do not claim the crop examples estimate how often failures occur.
 - A cross-modal depth montage can display source modality, estimate, signed reference-supported error change and confidence together. A contrasting failure row prevents hiding a material limitation. An architecture diagram can use an input thumbnail, latent feature stack, geometric volume and mathematical operator nodes to convey the actual method rather than a collection of text cards.
