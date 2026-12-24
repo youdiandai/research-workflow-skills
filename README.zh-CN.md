@@ -1,6 +1,6 @@
 # 科研工作流 Skills
 
-[English README](README.md) · [开源许可（0BSD）](LICENSE) · [贡献指南](CONTRIBUTING.md)
+[English README](README.md) · [开源许可（MIT）](LICENSE) · [贡献指南](CONTRIBUTING.md)
 
 面向 AI 辅助科研的五个互相衔接的 Skill，覆盖文献调研、科学创新设计、实验验证、学术写作以及专业科研绘图。
 
@@ -46,4 +46,5 @@ git clone https://github.com/youdiandai/research-workflow-skills.git
 
 欢迎提交通用科研流程改进、明确的问题复现以及不包含私人研究资产的示例。参见 [贡献指南](CONTRIBUTING.md)。
 
-本项目自有的 Skill 文本和说明采用 [BSD Zero Clause（0BSD）许可](LICENSE)，允许自由使用、修改、再发布和商业使用，无强制署名或开源衍生项目的要求，不提供任何保证。第三方工具和资料仍遵守各自许可。
+本项目自有的 Skill 文本和说明采用 [MIT 许可](LICENSE)，允许自由使用、修改、再发布和商业使用，复制或分发全部或主要内容时须保留版权及许可声明；不要求衍生项目开源，不提供任何保证。第三方工具和资料仍遵守各自许可。
+

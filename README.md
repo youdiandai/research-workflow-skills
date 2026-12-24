@@ -1,6 +1,6 @@
 # Research Workflow Skills
 
-[中文说明](README.zh-CN.md) · [0BSD license](LICENSE) · [Contributing](CONTRIBUTING.md)
+[中文说明](README.zh-CN.md) · [MIT license](LICENSE) · [Contributing](CONTRIBUTING.md)
 
 Five interoperable, evidence-led skills for AI-assisted scientific research: literature review, scientific contribution design, experimental validation, manuscript writing, and publication-quality figures.
 
@@ -86,4 +86,5 @@ See [the narrative review guide](skills/evidence-led-manuscript/references/narra
 
 Feedback, improvements and reproducible examples are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Keep real research data, unpublished manuscripts, credentials, private paths and personal conversation logs out of contributions.
 
-The original skill instructions and documentation in this repository are licensed under the [BSD Zero Clause License (0BSD)](LICENSE), an [OSI-approved permissive license](https://opensource.org/license/0BSD). You may use, copy, modify and redistribute them, including commercially, without an attribution or copyleft condition. No warranty is provided. Separately installed tools and third-party resources remain subject to their own licenses.
+The original skill instructions and documentation in this repository are licensed under the [MIT License](LICENSE), an [OSI-approved permissive license](https://opensource.org/license/mit). You may use, copy, modify and redistribute them, including commercially, subject to retaining the copyright and permission notices in copies or substantial portions. No warranty is provided. Separately installed tools and third-party resources remain subject to their own licenses.
+

@@ -18,4 +18,5 @@ Use generic examples to explain rules. An improvement should transfer beyond the
 
 ## License
 
-This repository uses the [BSD Zero Clause License (0BSD)](LICENSE). By submitting a contribution intended for inclusion, please ensure you have the right to contribute it under that license. Third-party material must retain its own applicable terms and should not be bundled without verifying compatibility.
+This repository uses the [MIT License](LICENSE). By submitting a contribution intended for inclusion, please ensure you have the right to contribute it under that license. Third-party material must retain its own applicable terms and should not be bundled without verifying compatibility.
+
